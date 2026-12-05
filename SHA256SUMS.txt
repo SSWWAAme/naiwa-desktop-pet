@@ -1,1 +1,1 @@
-b102f65812bbb431014539f7dedafd98b759c6c9bd022651b0dcb2f441cc3035 *naiwa-desktop-pet-4.7.7-windows-setup.exe
+8cd273a551c1bf593538a072d44a21f6b444d12de4487d44b3fc3f548000c95d *naiwa-desktop-pet-4.7.7-windows-online-setup.exe
